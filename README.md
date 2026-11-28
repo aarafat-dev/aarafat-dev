@@ -1,21 +1,32 @@
-# Hi, I'm AARAFAT EL HAJJAJI
+<div align="center">
 
-**Master's Student in Network & Information Systems Cybersecurity** (FS, Moulay Ismaïl University, Meknès)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=00FF41&center=true&vCenter=true&width=720&lines=%24+whoami+%3A+AARAFAT+EL+HAJJAJI;%24+role+%3A+Offensive+Security+%2F+Pentest;%24+team+%3A+R3D_HUNT3RS+%28CTF%29;%24+status+%3A+seeking+PFE+%E2%80%94+Feb+2027" alt="typing banner" />
 
-**Big Data Graduate** · **Full-Stack Dev** · **Cybersecurity Student** · CTF Player @ **R3D HUNT3RS**
+<a href="https://www.linkedin.com/in/aarafat-el-hajjaji/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://tryhackme.com/p/Zest"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
+<a href="mailto:contact.aarafatelhajjaji@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email" /></a>
 
-> **[STATUS]** Seeking a 6-month graduation internship (PFE) in **Offensive Security / Pentesting**, starting **February 2027**, anywhere in Morocco.
-
-`[LINKEDIN]` https://www.linkedin.com/in/aarafat-el-hajjaji/
-
-`[TRYHACKME]` https://tryhackme.com/p/Zest
-
-`[EMAIL]` contact.aarafatelhajjaji@gmail.com
+</div>
 
 ---
 
+```bash
+$ whoami
+AARAFAT EL HAJJAJI
 
-## CTF Results (with Proof)
+$ cat about.txt
+Master's Student in Network & Information Systems Cybersecurity
+FS, Moulay Ismaïl University, Meknès
+Big Data Graduate | Full-Stack Dev | Cybersecurity Student | CTF Player @ R3D HUNT3RS
+
+$ cat status.txt
+[STATUS] Seeking a 6-month graduation internship (PFE) in Offensive Security / Pentesting,
+         starting February 2027, anywhere in Morocco.
+```
+
+---
+
+## `./ctf_results.sh` (with proof)
 
 Team: **R3D HUNT3RS** ([LinkedIn](https://www.linkedin.com/company/r3d-hunt3rs/about/))
 
@@ -31,36 +42,56 @@ Team: **R3D HUNT3RS** ([LinkedIn](https://www.linkedin.com/company/r3d-hunt3rs/a
 
 ---
 
-
-## Security Projects
+## `./security_projects/`
 
 * **[HackMate](https://github.com/aarafat-dev/HackMate)**
 PTES-compliant pentest engagement management platform featuring finding tracking, an allowlisted terminal, automated `Nmap` / `Nikto` / `Gobuster` / `Nuclei` scans, an AI assistant, and report export.
+
+  ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
 * **[Access Control Simulator](https://github.com/aarafat-dev/access-control-simulator)**
 Interactive physical access control simulation (PIN, RFID, fingerprint, MFA) demonstrating attack vectors (brute force, badge cloning, social engineering, bypass) and defensive controls (attack detection, security alerts, access logging).
+
 * **[VulneraPredict](https://github.com/aarafat-dev/Vunlerability-Prediction-System)**
 Machine learning-driven prediction, severity ranking, and remediation recommendations for software vulnerabilities.
+
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+
 * **[ByteTrace](https://github.com/aarafat-dev/ByteTrace)**
 Converts TryHackMe sessions (browser + terminal activity) into structured Obsidian notes locally without leaking sensitive secrets.
 
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white) ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
+
 ---
 
+## `./skills --list`
 
-
-## Skills
-
-```ini
-[OFFENSIVE]
+### [OFFENSIVE]
 Web Pentesting (OWASP Top 10, OWASP Top 10 for LLM), Reverse Engineering, Cryptography, OSINT, Forensics
 
-[DEFENSIVE]
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square&logo=nmap&logoColor=white) ![Nuclei](https://img.shields.io/badge/Nuclei-000000?style=flat-square) ![Gobuster](https://img.shields.io/badge/Gobuster-000000?style=flat-square) ![Nikto](https://img.shields.io/badge/Nikto-000000?style=flat-square) ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)
+
+### [DEFENSIVE]
 Wazuh, ELK Stack
 
-[DEVELOPMENT]
-Python, PHP, JavaScript/TypeScript, Express.js, Node.js, Laravel, FastAPI, Next.js
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square&logo=wazuh&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 
-[INFRA & TOOLS]
-Docker, Kafka, Spark, Kubernetes, Git, GitLab
+### [DEVELOPMENT]
 
+<img src="https://skillicons.dev/icons?i=py,php,js,ts,nodejs,express,laravel,fastapi,nextjs,react&perline=10" alt="development icons" />
+
+### [INFRA & TOOLS]
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,kafka,spark,linux,bash,git,github,gitlab&perline=9" alt="infra icons" />
+
+### [DATA]
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,cassandra,neo4j,oracle,elasticsearch&perline=7" alt="database icons" />
+
+---
+
+```bash
+$ echo "Hunters never stop improving."
+Hunters never stop improving.
+$ _
 ```
-
