@@ -24,17 +24,13 @@ I also authored challenges for the HackFury CTF.
 
 ## Security Projects
 
-- **[HackMate](https://github.com/aarafat-dev/HackMate)**: PTES-compliant pentest engagement management platform (finding tracking, allowlisted terminal, Nmap / Nikto / Gobuster / Nuclei scans, AI assistant, report export). FastAPI, Next.js, TypeScript.
-- **[VulneraPredict](https://github.com/aarafat-dev/Vunlerability-Prediction-System)**: prediction, ranking, and remediation recommendations for software vulnerabilities (XGBoost, FastAPI, Next.js).
-- **[ByteTrace](https://github.com/aarafat-dev/ByteTrace)**: converts TryHackMe sessions (browser + terminal) into Obsidian notes locally without leaking secrets. Python, Firefox extension.
-
+- **[HackMate](https://github.com/aarafat-dev/HackMate)**: PTES-compliant pentest engagement management platform (finding tracking, allowlisted terminal, Nmap / Nikto / Gobuster / Nuclei scans, AI assistant, report export).
+- **[Access Control Simulator](https://github.com/aarafat-dev/access-control-simulator)**: interactive physical access control simulation (PIN, RFID, fingerprint, MFA) demonstrating attack vectors (brute force, badge cloning, social engineering, bypass) and defensive controls (attack detection, security alerts, access logging). 
+- **[VulneraPredict](https://github.com/aarafat-dev/Vunlerability-Prediction-System)**: prediction, ranking, and remediation recommendations for software vulnerabilities using machine learning.
+- **[ByteTrace](https://github.com/aarafat-dev/ByteTrace)**: converts TryHackMe sessions (browser + terminal) into Obsidian notes locally without leaking secrets. 
 ## Skills
 
-**Offensive:** Web pentesting (OWASP Top 10, OWASP Top 10 for LLM), Linux privilege escalation, reverse engineering, cryptography, OSINT, forensics
-**Tools:** Nmap, Nikto, Gobuster, Nuclei, Kali Linux, Wazuh
-**Development:** Python, TypeScript, FastAPI, Next.js, Docker
-
-## Currently
-
-- Regular practice on TryHackMe and Hack The Box
-- Publishing challenge write-ups (coming soon in a dedicated repository)
+**Offensive:** Web pentesting (OWASP Top 10, OWASP Top 10 for LLM), reverse engineering, cryptography, OSINT, forensics
+**Defensive:** Wazuh, ELK
+**Development:** Python, PHP, JavaScript/TypeScript, Express.js, Node.js , Laravel, FastAPI, Next.js
+**Tools:** Docker, Kafka, Spark, Kubernetes, Git, GitLab
