@@ -1,7 +1,6 @@
-```markdown
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│ aarafat@sec-lab:~$ whoami                                                    │
+│ aarafat@aarafat:~$ whoami                                                    │
 └──────────────────────────────────────────────────────────────────────────────┘
 
 ```
@@ -10,7 +9,7 @@
 
 **Master's Student in Network & Information Systems Cybersecurity** (FS, Moulay Ismaïl University, Meknès)
 
-**Big Data Graduate** · **Full-Stack Dev** · **Pentesting & Offensive Security** · CTF Player @ **R3D HUNT3RS**
+**Big Data Graduate** · **Full-Stack Dev** · *Cybersecurity Student** · CTF Player @ **R3D HUNT3RS**
 
 > **[STATUS]** Seeking a 6-month graduation internship (PFE) in **Offensive Security / Pentesting**, starting **February 2027**, anywhere in Morocco.
 
@@ -23,7 +22,7 @@
 ---
 
 ```text
-aarafat@sec-lab:~$ cat ./ctf_results.log --verified
+aarafat@aarafat:~$ cat ./ctf_results.log --verified
 
 ```
 
@@ -44,7 +43,7 @@ Team: **R3D HUNT3RS** ([LinkedIn](https://www.linkedin.com/company/r3d-hunt3rs/a
 ---
 
 ```text
-aarafat@sec-lab:~$ ls -la ~/security-projects/
+aarafat@aarafat:~$ ls -la ~/security-projects/
 
 ```
 
@@ -62,7 +61,7 @@ Converts TryHackMe sessions (browser + terminal activity) into structured Obsidi
 ---
 
 ```text
-aarafat@sec-lab:~\$ env | grep -E "OFFENSIVE|DEFENSIVE|DEV|TOOLS"
+aarafat@aarafat:~\$ env | grep -E "OFFENSIVE|DEFENSIVE|DEV|TOOLS"
 
 ```
 
@@ -83,6 +82,3 @@ Docker, Kafka, Spark, Kubernetes, Git, GitLab
 
 ```
 
-```
-
-```
