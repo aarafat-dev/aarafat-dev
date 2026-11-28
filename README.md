@@ -1,11 +1,4 @@
-```text
-┌──────────────────────────────────────────────────────────────────────────────┐
-│ aarafat@aarafat:~$ whoami                                                    │
-└──────────────────────────────────────────────────────────────────────────────┘
-
-```
-
-# AARAFAT EL HAJJAJI
+# Hi, I'm AARAFAT EL HAJJAJI
 
 **Master's Student in Network & Information Systems Cybersecurity** (FS, Moulay Ismaïl University, Meknès)
 
@@ -21,10 +14,6 @@
 
 ---
 
-```text
-aarafat@aarafat:~$ cat ./ctf_results.log --verified
-
-```
 
 ## CTF Results (with Proof)
 
@@ -42,10 +31,6 @@ Team: **R3D HUNT3RS** ([LinkedIn](https://www.linkedin.com/company/r3d-hunt3rs/a
 
 ---
 
-```text
-aarafat@aarafat:~$ ls -la ~/security-projects/
-
-```
 
 ## Security Projects
 
@@ -60,10 +45,7 @@ Converts TryHackMe sessions (browser + terminal activity) into structured Obsidi
 
 ---
 
-```text
-aarafat@aarafat:~\$ env | grep -E "OFFENSIVE|DEFENSIVE|DEV|TOOLS"
 
-```
 
 ## Skills
 
