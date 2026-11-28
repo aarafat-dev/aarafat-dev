@@ -2,7 +2,7 @@
 
 **Master's Student in Network & Information Systems Cybersecurity** (FS, Moulay Ismaïl University, Meknès)
 
-**Big Data Graduate** · **Full-Stack Dev** · *Cybersecurity Student** · CTF Player @ **R3D HUNT3RS**
+**Big Data Graduate** · **Full-Stack Dev** · **Cybersecurity Student** · CTF Player @ **R3D HUNT3RS**
 
 > **[STATUS]** Seeking a 6-month graduation internship (PFE) in **Offensive Security / Pentesting**, starting **February 2027**, anywhere in Morocco.
 
